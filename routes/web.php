@@ -4,6 +4,7 @@ use App\Http\Controllers\AdminController;
 use App\Http\Controllers\OrderController;
 use App\Http\Controllers\ProductController;
 use App\Http\Controllers\WorkoutController;
+use App\Http\Controllers\WorkoutRecommendationController;
 use App\Models\Order;
 use Illuminate\Support\Facades\Route;
 
@@ -20,3 +21,4 @@ Route::prefix('')->name('admin.')->group(function () {
 });
 
 Route::resource('workouts', WorkoutController::class);
+Route::get('workout-recommendations', [WorkoutRecommendationController::class, 'recommend'])->name('workouts.recommendations');
