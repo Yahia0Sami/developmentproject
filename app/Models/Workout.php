@@ -11,6 +11,8 @@ class Workout extends Model
         'muscle_group',
         'description',
         'video_url',
+        'experience',
+        'equipment',
     ];
 
     public function workoutPlans()
